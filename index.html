@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Krex</title>
-<meta name="description" content="Elegano is an intelligence for your home that you own — any model, any device, your data staying yours.">
+<title>Krex — Elegano (Revision 2)</title>
+<meta name="description" content="Krex, an intelligence for your home that you own. Any model, any device, your data, staying yours. Introducing Elegano;">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
@@ -25,13 +25,11 @@ body{margin:0;background:var(--plaster);color:var(--ink);
 h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--lamp);outline-offset:3px}
-
 /* ---------- hero: a house at dusk with one lit window ---------- */
 .hero{background:linear-gradient(180deg,var(--dusk) 0%,var(--dusk-2) 100%);color:var(--plaster);
   padding:clamp(48px,9vw,112px) 24px 0;overflow:hidden}
 .hero-inner{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:end}
 .hero h1{font-size:clamp(2.8rem,7vw,5.4rem);font-weight:700;letter-spacing:-.02em}
-.hero h1 small{display:block;font-size:.42em;font-weight:500;letter-spacing:0;color:var(--glow);margin-top:.5em}
 .hero p{max-width:34ch;font-size:1.25rem;color:#d4d7e6;margin:28px 0 56px}
 .hero p.tag{margin-bottom:20px}
 .hero p.intro{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:clamp(1.6rem,3.5vw,2.2rem);color:var(--lamp);margin:0 0 56px}
@@ -41,7 +39,6 @@ a{color:inherit}
 @keyframes on{from{fill:#39436f}to{fill:var(--lamp)}}
 @keyframes halo{from{opacity:0}to{opacity:.18}}
 @media (prefers-reduced-motion:reduce){.house .win,.house .halo{animation:none}}
-
 /* ---------- body sections ---------- */
 main{max-width:1080px;margin:0 auto;padding:0 24px}
 section{display:grid;grid-template-columns:240px 1fr;gap:48px;padding:72px 0;border-top:1px solid #d6d1c6}
@@ -50,15 +47,12 @@ section h2{font-size:1.6rem;font-weight:700;position:sticky;top:24px;align-self:
 .prose{max-width:62ch}
 .prose p{margin:0 0 1.1em}
 .prose p:last-child{margin-bottom:0}
-
 .principles{list-style:none;padding:0;margin:1.4em 0;display:grid;grid-template-columns:1fr 1fr;gap:28px 36px}
 .principles li{padding-left:18px;border-left:3px solid var(--lamp)}
 .principles b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:1.15rem;margin-bottom:4px}
 .rule{background:var(--dusk);color:var(--plaster);padding:22px 26px;border-radius:4px;margin-top:8px}
 .rule b{color:var(--lamp)}
-
 .name-it{font-size:1.35rem;font-style:italic;color:var(--dusk);margin-bottom:1em !important}
-
 /* layers diagram: a real top-to-bottom stack */
 .stack{margin:2em 0 1.4em;display:grid;gap:6px;max-width:560px}
 .layer{display:flex;justify-content:space-between;align-items:baseline;gap:16px;
@@ -71,10 +65,8 @@ section h2{font-size:1.6rem;font-weight:700;position:sticky;top:24px;align-self:
 .layer.out{background:transparent;border-style:dashed}
 .forever{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:1.3rem;color:var(--dusk)}
 .home-line{font-size:.9rem;color:var(--muted);margin-top:-2px}
-
 footer{background:var(--dusk);color:#c9cde0;text-align:center;padding:48px 24px;font-size:.95rem}
 footer strong{color:var(--plaster);font-family:"Bricolage Grotesque",sans-serif}
-
 @media (max-width:760px){
   .hero-inner{grid-template-columns:1fr;gap:0}
   .house{max-width:300px;justify-self:center}
@@ -85,13 +77,12 @@ footer strong{color:var(--plaster);font-family:"Bricolage Grotesque",sans-serif}
 </style>
 </head>
 <body>
-
 <header class="hero">
   <div class="hero-inner">
     <div>
       <h1>Krex</h1>
-      <p class="tag">An intelligence for your home that you own — any model, any device, your data staying yours.</p>
-      <p class="intro">Introducing Elegano</p>
+      <p class="tag">Krex, an intelligence for your home that you own. Any model, any device, your data, staying yours.</p>
+      <p class="intro">Introducing Elegano;</p>
     </div>
     <svg class="house" viewBox="0 0 400 320" role="img" aria-label="A house at dusk with one window lit">
       <circle class="halo" cx="200" cy="190" r="110"/>
@@ -105,66 +96,59 @@ footer strong{color:var(--plaster);font-family:"Bricolage Grotesque",sans-serif}
     </svg>
   </div>
 </header>
-
 <main>
   <section id="what">
     <h2>What Elegano is</h2>
     <div class="prose">
-      <p>Elegano is a private intelligence for your home. It listens, remembers, and helps — but it runs on your terms, not some company's. You choose which AI models it uses, which devices it lives on, and what it's allowed to know. Your data... stays in your home; unless you say otherwise.</p>
-      <p>It all runs on B_Hive, the Blot network: a hive of small pods around your home, each one a B_Stub.</p>
-      <p>Most home assistants today are the front door to someone else's cloud.</p>
-      <p>Elegano is the opposite... the intelligence belongs to you, and the company behind it is merely a guest in your home; not the landlord.</p>
+      <p>Elegano is a private intelligence for your home. It listens, remembers, and helps, but it runs on your terms, not some company's. You choose which AI models it uses, which devices it lives on, and what it's allowed to know. Your data stays in your home unless you say otherwise.</p>
+      <p>Most home assistants today are the front door to somebody else's cloud. Elegano is the opposite. The intelligence belongs to you, and the company behind it is merely a guest in your home, not the landlord.</p>
     </div>
   </section>
-
   <section id="idea">
     <h2>The idea<svg class="bulb" viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true" style="vertical-align:-0.12em;margin-left:.3em"><path d="M12 2a7 7 0 0 0-4 12.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26A7 7 0 0 0 12 2z" fill="#f3c262"/><rect x="9" y="19" width="6" height="1.6" rx=".8" fill="#9a7a2e"/><rect x="10" y="21.4" width="4" height="1.6" rx=".8" fill="#9a7a2e"/></svg></h2>
     <div class="prose">
-      <p>The AI world is being built at both ends. At the bottom are the models — the engines that do the thinking. In other words, the AI intelligence itself. At the top are the apps, you know, the chat windows and assistants people actually touch. But; between them lives a layer almost no one has addressed: the part that connects any model to any device, carries your memory, your actual identity, so to speak, to whatever device you own. I call that the middle layer; we named it Insight Core. It doesn't care which model you prefer or which device you own. It's the connective tissue that makes them work together as one assistant that's truly yours. It also enforces the rules on what may leave your home; we refer to that as Blot Shield.</p>
-      <p>As the models get better and the devices change, the middle stays steady. Insight Core will always be there.</p>
-      <p>You never have to start over... Eternally.</p>
+      <p>The AI world is being built at both ends. At the bottom are the models. The engines that do the thinking. In other words, the AI intelligence itself. At the top are the apps. You know, the chat windows and the assistants that people actually touch.</p>
+      <p>But between them lives a layer almost no one has addressed. The part that connects any model to any device carries your memory, your actual identity, so to speak, to whatever device you own. I call that the middle layer. We named it Insight Core. It doesn't care which model you prefer or which device you own. It's the connective tissue that makes them work together as one assistant that's truly yours. It also enforces the rules on what may leave your home. We refer to that as Blot Shield.</p>
+      <p>As the model gets better and the devices change, the middle stays steady. Insight Core will always be there.</p>
+      <p>You never have to start over. Ever.</p>
     </div>
   </section>
-
   <section id="principles">
     <h2>The principles</h2>
     <div class="prose">
       <p>Four commitments shape every decision.</p>
       <ul class="principles">
-        <li><b>Model-agnostic</b>Use any AI model — local or cloud, today's or next year's. Elegano is never locked to one.</li>
-        <li><b>Device-agnostic</b>It lives on the hardware you choose and works across all of it, instead of trapping you into one brand.</li>
-        <li><b>Privacy-first</b>Your data; stays home by default. Anything that leaves does so only by rules, that you set, enforced by Blot Shield. Only you can see what goes where.<br>You decide...</li>
-        <li><b>Local-first</b>It runs on your own hardware whenever it can, so it keeps working, when the internet doesn't.<br>So the private parts; stay private...</li>
+        <li><b>Model agnostic</b>Use any AI model, local or cloud, today's or next year's. Elegano is never locked to one.</li>
+        <li><b>Device agnostic</b>It lives on the hardware you choose, and works across all of it. Instead of trapping you into one brand.</li>
+        <li><b>Privacy first</b>Your data stays home by default. Anything that leaves, does so only by rules. That you set, enforced by Blot Shield. Only you can see what goes where. You decide.</li>
+        <li><b>Local first</b>It runs on your own hardware wherever, whenever it can. So it keeps working when the internet doesn't. So the private parts stay private.</li>
       </ul>
-      <p class="rule">Underneath these is one more rule that keeps the whole thing honest: <b>the middle stays the middle.</b> Insight Core coordinates; it never quietly becomes the brain. The thinking happens in models you can see and swap. That's what keeps Elegano something you can trust and inspect, rather than another black box in the middle of your home.</p>
+      <p class="rule">Underneath these is one more rule that keeps the whole thing honest. <b>The middle stays the middle.</b> Insight Core coordinates. It never becomes the brain. The thinking happens in the models. You can see and swap. That's what keeps Elegano something that you can trust and inspect, rather than another black box in the middle of your home.</p>
     </div>
   </section>
-
   <section id="name">
-    <h2>You name it</h2>
+    <h2><span>The Assistant</span><br><span>You name it</span></h2>
     <div class="prose">
-      <p class="name-it">Elegano's assistant doesn't come with a name. You give it one.</p>
-      <p>Call it anything — a word from a story you love, a family inside joke, the name of something you miss. It's yours, so it should answer to any name you choose.</p>
+      <p class="name-it">Assistant. You name it. Elegano's assistant doesn't come with a name. You give it one.</p>
+      <p>Call it anything... A word from a story you love; a family inside joke. The name of something you miss. It's yours. So it should answer to any name that you choose.</p>
       <p>This isn't a small touch. Every other home assistant arrives with the company's name choice; already on it, and you're a visitor in its world. Here it's reversed: the intelligence is the product, and the identity belongs to whoever owns it. The first thing Elegano hands you is the right to decide who it is — and that's the same promise the rest of it keeps about your data, your models, and your home.</p>
     </div>
   </section>
-
   <section id="layers">
     <h2>How it fits together</h2>
     <div class="prose">
-      <p>Think of it in multiple layers, including the middle layer. You talk to the assistant by the name that you gave it. Your devices, any brand; are how it sees and hears. Underneath them sits the Insight Core, the coordinator that carries your memory and identity, routes each request, and enforces what can actually leave the house. Below that are the models that do the actual thinking, the AI, by itself; local or cloud, swappable at any time.</p>
+      <p>Think of it in multiple layers, including the middle layer. You talk to the assistant by the name that you gave it. Your devices, any brand, are how it sees and hears. Underneath them sits the Insight Core, the coordinator that carries your memory and your identity, routes each request, and enforces what can actually leave your house. Below that are the models that do the actual thinking. The AI, by itself, local or cloud. Swappable at any time.</p>
       <div class="stack" aria-label="The layers, top to bottom">
-        <div class="layer"><span>Your assistant</span><em>the actual name that you gave it</em></div>
+        <div class="layer"><span>The assistant</span><em>the actual name that you gave it</em></div>
         <div class="layer"><span>Your devices</span><em>any brand, that's actually how it sees and hears</em></div>
-        <div class="layer core"><span>The Insight Core</span><em>all the memories, identity, routing, and the rules, included in the middle</em></div>
+        <div class="layer core"><span>The Insight Core</span><em>all the memories, your identity, routing, and the rules are included in the middle layer</em></div>
         <div class="layer out"><span>The models (AI intelligence)</span><em>whether it's at home or in the cloud, it's hot swappable</em></div>
       </div>
-      <p class="home-line">All the layers live in your home now, including the middle layer. Dashed can be outside it — only by your rules.</p>
+      <p class="home-line">Multiple layers live in your home now, including the middle layer. Models can be outside it only by your rules.</p>
       <p>The multiple layers live in your home now. Insight Core is the steady middle: models change below it, devices change above it, and your experience stays whole.</p>
       <p class="forever">...Forever.</p>
     </div>
   </section>
-
   <section id="blot">
     <h2>The Blot family</h2>
     <div class="prose">
@@ -172,7 +156,6 @@ footer strong{color:var(--plaster);font-family:"Bricolage Grotesque",sans-serif}
       <p>The Blot devices are the in-home pieces you meet day to day, and Insight Core is the steady coordinator they work through — the one that carries your memory and identity, routes each request, and enforces what may leave the house. Like the rest of it, Blot lives in your home and works by your rules.</p>
     </div>
   </section>
-
   <section id="going">
     <h2>Where it's going</h2>
     <div class="prose">
@@ -181,10 +164,8 @@ footer strong{color:var(--plaster);font-family:"Bricolage Grotesque",sans-serif}
     </div>
   </section>
 </main>
-
-<footer data-v="3">
-  <strong>Krex</strong> — built in the open by James Palmer
+<footer>
+  <strong>Krex</strong> — built in the open by James Palmer (Revision 2)
 </footer>
-
 </body>
 </html>
