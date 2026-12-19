@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Krex — Elegano (Revision 2)</title>
+<title>Krex — Elegano (Revision 3)</title>
 <meta name="description" content="Krex, an intelligence for your home that you own. Any model, any device, your data, staying yours. Introducing Elegano;">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -71,6 +71,15 @@ section h2{font-size:1.6rem;font-weight:700;position:sticky;top:24px;align-self:
 .signup button:hover{background:var(--dusk-2)}
 .signup-msg{font-size:.95rem;color:var(--muted);margin-top:10px;min-height:1.4em}
 .hp{position:absolute;left:-9999px}
+/* assistant section set apart in the lamp yellow from the top */
+section.yellow{background:var(--lamp);border-top:0;border-radius:6px;padding:56px 40px;margin:24px -40px}
+section.yellow + section{border-top:0}
+section.yellow .name-it{color:var(--dusk)}
+/* shield behind the Blot family heading */
+.shield-h{isolation:isolate}
+.shield-h span{position:relative;display:inline-block;padding:18px 0 22px}
+.shield-h span::before{content:"";position:absolute;z-index:-1;left:50%;top:50%;width:150px;height:180px;transform:translate(-50%,-50%);
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 120'%3E%3Cpath d='M50 4 L92 18 V58 C92 86 72 106 50 116 C28 106 8 86 8 58 V18 Z' fill='%23f3c262' fill-opacity='.35' stroke='%231d2547' stroke-opacity='.25' stroke-width='3'/%3E%3C/svg%3E") center/contain no-repeat}
 footer{background:var(--dusk);color:#c9cde0;text-align:center;padding:48px 24px;font-size:.95rem}
 footer strong{color:var(--plaster);font-family:"Bricolage Grotesque",sans-serif}
 @media (max-width:760px){
@@ -79,6 +88,7 @@ footer strong{color:var(--plaster);font-family:"Bricolage Grotesque",sans-serif}
   section{grid-template-columns:1fr;gap:20px;padding:52px 0}
   section h2{position:static}
   .principles{grid-template-columns:1fr}
+  section.yellow{margin:24px -12px;padding:40px 20px}
 }
 </style>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "76cc235d0db846c3ac06ad8cfef4ce77"}'></script><!-- End Cloudflare Web Analytics -->
@@ -116,7 +126,7 @@ footer strong{color:var(--plaster);font-family:"Bricolage Grotesque",sans-serif}
     <div class="prose">
       <p>The AI world is being built at both ends. At the bottom are the models. The engines that do the thinking. In other words, the AI intelligence itself. At the top are the apps. You know, the chat windows and the assistants that people actually touch.</p>
       <p>But between them lives a layer almost no one has addressed. The part that connects any model to any device carries your memory, your actual identity, so to speak, to whatever device you own. I call that the middle layer. Well, we have addressed it, with what we call Insight Core. It doesn't care which model you prefer or which device you own. It's the connective tissue that makes them work together as one assistant that's truly yours. It also enforces the rules on what may leave your home. We refer to that as Blot Shield.</p>
-      <p>As the model gets better and the devices change, the middle stays steady. Insight Core will always be there.</p>
+      <p>As the models get better and the devices change, the middle stays steady. Insight Core will always be there.</p>
       <p>You never have to start over. Ever.</p>
     </div>
   </section>
@@ -126,48 +136,53 @@ footer strong{color:var(--plaster);font-family:"Bricolage Grotesque",sans-serif}
       <p>Four commitments shape every decision.</p>
       <ul class="principles">
         <li><b>Model agnostic</b>Use any AI model, local or cloud, today's or next year's. Elegano is never locked to one.</li>
-        <li><b>Device agnostic</b>It lives on the hardware you choose, and works across all of it. Instead of trapping you into one brand.</li>
+        <li><b>Device agnostic</b>It lives on the hardware you choose, and works across all of it. Instead of trapping you in one brand.</li>
         <li><b>Privacy first</b>Your data stays home by default. Anything that leaves, does so only by rules. That you set, enforced by Blot Shield. Only you can see what goes where. You decide.</li>
-        <li><b>Local first</b>It runs on your own hardware wherever, whenever it can. So it keeps working even when the internet doesn't. So the private parts stay private.</li>
+        <li><b>Local first</b>It runs on your own hardware wherever, whenever it can. So it keeps working even when the internet doesn't. So private matters stay private.</li>
       </ul>
-      <p class="rule">Underneath these is one more rule that keeps the whole thing honest. <b>The middle stays the middle.</b> Insight Core coordinates. It never becomes the brain. The thinking happens in the models. You can see and swap. That's what makes Elegano trustworthy and loyal, something you can rely on and inspect, rather than another black box in the middle of your home.</p>
+      <p class="rule">Underneath these is one more rule that keeps the whole thing honest. <b>The middle stays the middle.</b> Insight Core coordinates. It never becomes the brain. The thinking happens in the models you can see and swap. That's what keeps Elegano solid...<br>Something you can trust and inspect, rather than another black box in the middle of your home.</p>
     </div>
   </section>
-  <section id="name">
-    <h2><span>An assistant</span><br><span>that you name</span></h2>
+  <section id="name" class="yellow">
+    <h2>You give it its identity</h2>
     <div class="prose">
-      <p class="name-it">Of course, Elegano's assistant doesn't come with one. You give it one.</p>
-      <p>Call it anything... A word from a story you love; a family inside joke. The name of something you miss. It's yours. So it should answer to any name that you choose.</p>
-      <p>This isn't a small touch. Every other home assistant arrives with the company's name choice; already on it, and you're a visitor in its world. Here it's reversed: the intelligence is the product, and the identity belongs to whoever owns it. The first thing Elegano hands you is the right to decide who it is — and that's the same promise the rest of it keeps about your data, your models, and your home.</p>
+      <p class="name-it">Elegano's assistant doesn't come with a name. You create one.</p>
+      <p>Call it anything. A word from a story that you love. A family inside joke. The name of something you miss. It's yours, so it should answer to any name that you choose.</p>
+      <p>That isn't a small touch. Every other home assistant arrives with the company's chosen name already on it, and you're a visitor in its world. Here, it's reversed. The intelligence is the product, and the identity belongs to whoever owns it. The first thing Elegano hands you is the right to decide who it is. That's the same promise the rest of it keeps about your data, your models, and your home.</p>
     </div>
   </section>
   <section id="layers">
     <h2>How it fits together</h2>
     <div class="prose">
-      <p>Think of it in multiple layers, including the middle layer. You talk to the assistant by the name that you gave it. Your devices, any brand, are how it sees and hears. Underneath them sits the Insight Core, the coordinator that carries your memory and your identity, routes each request, and enforces what can actually leave your house. Below that are the models that do the actual thinking. The AI, by itself, local or cloud. Swappable at any time.</p>
+      <p>Think of it in multiple layers, including the middle layer. You talk to the assistant by the name that you gave it. Your devices, any brand. This is actually how it sees and hears. Underneath them sits Insight Core, the coordinator that carries your memory... and your identity, the one thing that's always yours. It routes each request and enforces what can actually leave your house. Below that are the models that do the actual thinking. The AI, by itself, local or cloud. Swappable at any time.</p>
       <div class="stack" aria-label="The layers, top to bottom">
         <div class="layer"><span>The assistant</span><em>the actual name that you gave it</em></div>
-        <div class="layer"><span>Your devices</span><em>any brand, that's actually how it sees and hears</em></div>
-        <div class="layer core"><span>The Insight Core</span><em>all the memories, your identity, routing, and the rules are included in the middle layer</em></div>
+        <div class="layer"><span>Your devices</span><em>any brand. This is actually how it sees and hears</em></div>
+        <div class="layer core"><span>Insight Core</span><em>Insight Core is the middle layer. It holds your memories, your identity, the routing and the rules.</em></div>
         <div class="layer out"><span>The models (AI intelligence)</span><em>whether it's at home or in the cloud, it's hot swappable</em></div>
       </div>
-      <p class="home-line">Multiple layers live in your home now, including the middle layer. Models can be outside it only by your rules.</p>
-      <p>The multiple layers live in your home now. Insight Core is the steady middle: models change below it, devices change above it, and your experience stays whole.</p>
-      <p class="forever">...Forever.</p>
+      <p>Models can live outside your home, but only by your rules.</p>
+      <p>Multiple layers live in your home now. Insight Core is the steady middle. Models change below it, devices change above it, and your experience stays whole... forever.</p>
     </div>
   </section>
   <section id="blot">
-    <h2>The Blot family</h2>
+    <h2 class="shield-h"><span>The Blot family</span></h2>
     <div class="prose">
-      <p>Blot is a family of perceptional products in your home: the Blot devices in your rooms, which see, hear, notice and respond, and the Blot Store. It is built on the fact that each person has a different perception. Blot learns how each person sees things and responds to that view.</p>
-      <p>The Blot devices are the in-home pieces you meet day to day, and Insight Core is the steady coordinator they work through — the one that carries your memory and identity, routes each request, and enforces what may leave the house. Like the rest of it, Blot lives in your home and works by your rules.</p>
+      <p>Blot is a family of "perceptual" products that live in your home.</p>
+      <p>The Blot devices in your rooms see, hear, notice and respond.</p>
+      <p>It's built on the idea that each person has a different perception. Blot learns how each person sees things and responds to that view.</p>
+      <p>The Blot devices are the in-home pieces you meet day to day. And Insight Core is the steady coordinator they work through.</p>
+      <p>It's the one that carries your memory and your identity, routes each request, and enforces what may leave the house.</p>
+      <p>Like the rest of it, Blot lives in your home and works by your rules.</p>
     </div>
   </section>
   <section id="going">
     <h2>Where it's going</h2>
     <div class="prose">
-      <p>Elegano is being built in the open. The architecture and the thinking behind it are published as they grow, so anyone can see how it works and why — not just trust a brochure. The pieces are arriving at the right moment: local models are now good enough to run on hardware you can buy, and more people want their private lives to stay private.</p>
-      <p>If that sounds like the kind of thing your home should run on, follow along. The build is happening in public, one piece at a time, and the people watching early help shape what it becomes.</p>
+      <p>Elegano is built in the open. The architecture and thinking behind it are published as they grow, so anyone can see how it works and why, not just a brochure.</p>
+      <p>The pieces are arriving at the right moment. Local models are now good enough to run on hardware you can buy. And more people want their private lives to stay private.</p>
+      <p>If that sounds like the kind of thing your home should run on, follow along.</p>
+      <p>The build is happening in public, one piece at a time. And the people watching early help shape what it becomes.</p>
       <form class="signup" id="signup" action="https://formspree.io/f/mjyrrede" method="POST">
         <label for="email" class="hp">Email</label>
         <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email">
@@ -179,7 +194,7 @@ footer strong{color:var(--plaster);font-family:"Bricolage Grotesque",sans-serif}
   </section>
 </main>
 <footer>
-  <strong>Krex</strong> — built in the open by James Palmer (Revision 2)
+  <strong>Krex</strong> — built in the open by James Palmer (Revision 3)
 </footer>
 <script>
 document.getElementById('signup').addEventListener('submit', async function(e){
